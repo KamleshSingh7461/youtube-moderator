@@ -1,0 +1,20 @@
+{
+  "name": "youtube-moderator-simple",
+  "version": "1.0.0",
+  "description": "Simple YouTube Live Chat Moderator",
+  "main": "simple-server.js",
+  "scripts": {
+    "start": "node simple-server.js",
+    "dev": "nodemon simple-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["youtube", "moderation", "chat", "simple"],
+  "author": "Your Name",
+  "license": "MIT"
+}

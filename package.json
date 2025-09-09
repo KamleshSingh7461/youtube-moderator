@@ -1,0 +1,39 @@
+{
+  "name": "youtube-moderator",
+  "version": "1.0.0",
+  "description": "YouTube Live Chat Moderation System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "client": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "dev:full": "concurrently \"npm run dev\" \"npm run client\"",
+    "test": "node test-setup.js",
+    "start:full": "node start.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "googleapis": "^128.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "node-cron": "^3.0.3",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "youtube",
+    "moderation",
+    "chat",
+    "live-streaming"
+  ],
+  "author": "YouTube Moderator",
+  "license": "MIT"
+}
